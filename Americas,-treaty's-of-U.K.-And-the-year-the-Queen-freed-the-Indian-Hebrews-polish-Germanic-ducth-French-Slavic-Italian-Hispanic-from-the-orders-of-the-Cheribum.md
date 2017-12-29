@@ -2,6 +2,9 @@ Confederations
 
 https://github.com/BookofLife
 Also thank you to Queen Elizabeth for honoring the Indians and for her charity to us.
+https://en.m.wikipedia.org/wiki/Slavs
+I follow this order back to Judah and the tribes of Israel 
+
 ![img_2548](https://user-images.githubusercontent.com/23278249/34447719-8182fff8-ec9b-11e7-9c5a-8120b8550af4.PNG)
 ![img_2592](https://user-images.githubusercontent.com/23278249/34447720-81bb57ea-ec9b-11e7-8b8a-0999b829b2d9.PNG)
 ![img_2997](https://user-images.githubusercontent.com/23278249/34447721-81dace2c-ec9b-11e7-8cf4-2979ae9ffeda.PNG)
