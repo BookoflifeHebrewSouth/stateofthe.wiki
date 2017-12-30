@@ -6,3 +6,4 @@ https://en.m.wikipedia.org/wiki/Guardia
 
 https://en.m.wikipedia.org/wiki/Guardian_angel
 The Guadian angel is Hebrew she is protector of the truth and the tree of life and ark of the covenant she also protects the inocent 
+Depositorys are a scary thing when someone pipelines money from them for example mine. 
