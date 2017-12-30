@@ -1,3 +1,4 @@
 Napali 
 https://en.m.wikipedia.org/wiki/Publicly_owned_treatment_works
 Right now they filter the money of the Hebrews in this manner it's an stigma that ends up killed them. 
+When Queen Elizabeth paid fuedal manga carta honored her promise to the treaty mandate PALETINE. She gave the western hemesphere back and who blocked it stepped in and said they arnt civiled people for ever. So that is a dead end situation...When dcfs ran in homes with out warrent and typed up paper saying your unfit on a biblical scale where do put these juveniles and when they mixed the parent less kids with young criminals kids they attached them to another stigma. 
