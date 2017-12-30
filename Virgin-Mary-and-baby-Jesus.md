@@ -6,4 +6,5 @@ https://en.m.wikipedia.org/wiki/Guardia
 
 https://en.m.wikipedia.org/wiki/Guardian_angel
 The Guadian angel is Hebrew she is protector of the truth and the tree of life and ark of the covenant she also protects the inocent 
-Depositorys are a scary thing when someone pipelines money from them for example mine. If they pipeline from a side ways one or two people away it makes it look like they are taking the money same thing for the engineers 
+Depositorys are a scary thing when someone pipelines money from them for example mine. If they pipeline from a side ways one or two people away it makes it look like they are taking the money same thing for the engineers.
+The rule you can't take advantage unless they are drug addicts. In my case the remove my Facebook from apples and androids they wipe out all together phone won't even charge, after dozens of facebooks emails devices and going crazy I discovered how messed up this really is and time to wake up the world to the truth and the wall meant the usual man victims inocents nautalis will at least be safer l owing that the world understands how messed up it is to do that to the patron Guadiana Angels of the Hebrew sefardics bloodlines order.
