@@ -14,3 +14,5 @@ https://en.m.wikipedia.org/wiki/Roman_Ritual
 https://en.m.wikipedia.org/wiki/Illuminated_manuscript
 https://en.m.wikipedia.org/wiki/Voynich_manuscript
 Ok so it was illuminated and so what was the response 
+https://en.m.wikipedia.org/wiki/Filibuster
+So put it off bs make another treaty 
