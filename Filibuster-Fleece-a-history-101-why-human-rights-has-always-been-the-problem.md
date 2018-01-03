@@ -16,3 +16,5 @@ https://en.m.wikipedia.org/wiki/Voynich_manuscript
 Ok so it was illuminated and so what was the response 
 https://en.m.wikipedia.org/wiki/Filibuster
 So put it off bs make another treaty 
+https://en.m.wikipedia.org/wiki/List_of_Japanese_operations_during_World_War_II
+So a war surrounding this whole topic was this around the water gate
