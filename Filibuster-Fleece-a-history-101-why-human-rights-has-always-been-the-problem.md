@@ -18,3 +18,5 @@ https://en.m.wikipedia.org/wiki/Filibuster
 So put it off bs make another treaty 
 https://en.m.wikipedia.org/wiki/List_of_Japanese_operations_during_World_War_II
 So a war surrounding this whole topic was this around the water gate
+https://en.m.wikipedia.org/wiki/American_Medical_Association
+Is this why they're killing so many doctors what were they really up to. 
