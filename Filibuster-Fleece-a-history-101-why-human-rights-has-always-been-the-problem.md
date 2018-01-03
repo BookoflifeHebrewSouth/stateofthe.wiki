@@ -4,3 +4,13 @@ https://en.m.wikipedia.org/wiki/Watergate_scandal
 This is something similiar to the Golden Fleece filibuster joke on a Hebrew sefardic lineages from Genesis and why it's so devastating that they made a mockery and joke of them.
 https://en.m.wikipedia.org/wiki/List_of_federal_political_scandals_in_the_United_States
 Golden Fleece award 2015 scandal 
+https://en.m.wikipedia.org/wiki/William_Proxmire
+https://en.m.wikipedia.org/wiki/Genocide
+https://en.m.wikipedia.org/wiki/Golden_Fleece_Award
+https://en.m.wikipedia.org/wiki/Order_of_the_Golden_Fleece
+https://en.m.wikipedia.org/wiki/Jean_Le_F%C3%A8vre_de_Saint-Remy
+Vincent von gohn there's a certain type of event surrounding this award some type of curse 
+https://en.m.wikipedia.org/wiki/Roman_Ritual
+https://en.m.wikipedia.org/wiki/Illuminated_manuscript
+https://en.m.wikipedia.org/wiki/Voynich_manuscript
+Ok so it was illuminated and so what was the response 
