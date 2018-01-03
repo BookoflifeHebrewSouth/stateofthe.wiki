@@ -24,3 +24,5 @@ https://www.google.com/amp/s/nypost.com/2017/12/05/nypd-surgeon-busted-in-massiv
 https://www.coinschedule.com/icos/e470/golden-fleece-ico.html
 Let's all add our two cents but what about those who it was directed at.
 Was USA trying to murder a citizen of USA for no reason more upsetting a female mother what is wrong with the government today.
+https://en.m.wikipedia.org/wiki/Taxpayers_for_Common_Sense
+I might be a nobody but there's plenty of folks sueing and this could be a major issue across the world.
