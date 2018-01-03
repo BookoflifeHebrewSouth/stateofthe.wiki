@@ -20,3 +20,7 @@ https://en.m.wikipedia.org/wiki/List_of_Japanese_operations_during_World_War_II
 So a war surrounding this whole topic was this around the water gate
 https://en.m.wikipedia.org/wiki/American_Medical_Association
 Is this why they're killing so many doctors what were they really up to. 
+https://www.google.com/amp/s/nypost.com/2017/12/05/nypd-surgeon-busted-in-massive-health-insurance-scam/amp/
+https://www.coinschedule.com/icos/e470/golden-fleece-ico.html
+Let's all add our two cents but what about those who it was directed at.
+Was USA trying to murder a citizen of USA for no reason more upsetting a female mother what is wrong with the government today.
