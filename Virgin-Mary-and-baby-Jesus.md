@@ -12,3 +12,8 @@ https://en.m.wikipedia.org/wiki/Guardia_Sanframondi
 https://en.m.wikipedia.org/wiki/Comune
 https://en.m.wikipedia.org/wiki/Guardia_Piemontese
 https://en.m.wikipedia.org/wiki/Occitan_language
+https://en.m.wikipedia.org/wiki/Saint_Anne
+
+
+https://en.m.wikipedia.org/wiki/Gatekeeper
+
