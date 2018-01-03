@@ -29,3 +29,6 @@ I might be a nobody but there's plenty of folks sueing and this could be a major
 https://en.m.wikipedia.org/wiki/Sanitary_sewer
 https://en.m.wikipedia.org/wiki/Publicly_owned_treatment_works
 Is this where out book go even if they are legally copyrighted an licensed. 
+https://www.investopedia.com/terms
+D.C 09 what was the ordeal about 
+https://mobile.nytimes.com/2012/09/12/business/whistle-blower-awarded-104-million-by-irs.html?referer=https://www.google.com/
