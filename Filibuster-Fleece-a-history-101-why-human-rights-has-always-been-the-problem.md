@@ -26,3 +26,6 @@ Let's all add our two cents but what about those who it was directed at.
 Was USA trying to murder a citizen of USA for no reason more upsetting a female mother what is wrong with the government today.
 https://en.m.wikipedia.org/wiki/Taxpayers_for_Common_Sense
 I might be a nobody but there's plenty of folks sueing and this could be a major issue across the world.
+https://en.m.wikipedia.org/wiki/Sanitary_sewer
+https://en.m.wikipedia.org/wiki/Publicly_owned_treatment_works
+Is this where out book go even if they are legally copyrighted an licensed. 
