@@ -36,3 +36,5 @@ https://mobile.nytimes.com/2017/12
 Ok so we get it there will never be a israel PALETINE
 https://www.hrw.org/world-report
 At least someones watching out for human right s
+http://www.mythweb.com/encyc/entries/jason.html
+And what's up with this dude hope he isn't trying to kill anyone. 
