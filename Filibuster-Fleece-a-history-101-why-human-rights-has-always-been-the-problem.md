@@ -38,3 +38,7 @@ https://www.hrw.org/world-report
 At least someones watching out for human right s
 http://www.mythweb.com/encyc/entries/jason.html
 And what's up with this dude hope he isn't trying to kill anyone. 
+http://www.britainexpress.com/History
+What does it have to do with the fuedal system.
+https://en.m.wikipedia.org/wiki/Serfdom
+Serfing  USA ??
