@@ -33,4 +33,6 @@ https://www.investopedia.com/terms
 D.C 09 what was the ordeal about 
 https://mobile.nytimes.com/2012/09/12/business/whistle-blower-awarded-104-million-by-irs.html?referer=https://www.google.com/
 https://mobile.nytimes.com/2017/12
-Ok so we get it there will never be a israel PALETINE 
+Ok so we get it there will never be a israel PALETINE
+https://www.hrw.org/world-report
+At least someones watching out for human right s
