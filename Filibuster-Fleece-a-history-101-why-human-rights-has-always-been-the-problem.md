@@ -40,5 +40,10 @@ http://www.mythweb.com/encyc/entries/jason.html
 And what's up with this dude hope he isn't trying to kill anyone. 
 http://www.britainexpress.com/History
 What does it have to do with the fuedal system.
-https://en.m.wikipedia.org/wiki/Serfdom
+https://en.m.wikipedia.org/wiki/Serffdom
 Serfing  USA ??
+"DOVE AWARDS SPIN OFF FROM THE GOLDEN FLEECE AWARD"
+https://www.google.com/amp/s/www.hollywoodreporter.com/amp/news/las-vegas-police-responding-active-shooter-at-mandalay-bay-hotel-1044760
+"USA and its capital, "not chosen woman" why America should go back politics 101.
+https://en.m.wikipedia.org/wiki/September_11_attacks
+
